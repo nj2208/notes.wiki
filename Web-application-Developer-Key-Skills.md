@@ -23,6 +23,9 @@
 
 # Database
 * SQL/NoSQL
+* JPA
+* SQL Alchemy
+* Hibernate
 
 # Identity
 * OKTA
@@ -41,3 +44,6 @@
 
 # Testing
 * Junit
+
+# IDE
+* IntelliJ
