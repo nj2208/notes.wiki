@@ -8,6 +8,12 @@
 | Learning |[Skills](https://github.com/nj2208/notes/wiki/Key-skills) to refresh | In-Progress | 2 hr |
 
 
+# Daily Progress 
+
+| Goal| Date| Status |
+| --- | --- | --- | --- |
+| AWS Certified Cloud Practitioner | 18 March  |  | 
+
 
 
 
