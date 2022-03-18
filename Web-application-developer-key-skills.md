@@ -26,6 +26,7 @@
 * JPA
 * SQL Alchemy
 * Hibernate
+* Redis
 
 # Identity
 * OKTA
@@ -34,7 +35,7 @@
 # Microservice Communication
 * Kafka
 * RabbitMQ
-* GPRC
+* Grpc
 
 # Tools
 * EKS
@@ -44,6 +45,7 @@
 
 # Testing
 * Junit
+* Mockito
 
 # IDE
 * IntelliJ
