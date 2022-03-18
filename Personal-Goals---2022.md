@@ -11,6 +11,8 @@
 
 # Job Change
 
+Switch to decent paying job in 2022
+
 # Learning
 
 [Skills](https://github.com/nj2208/notes/wiki/Key-skills)
