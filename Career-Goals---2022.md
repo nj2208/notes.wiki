@@ -10,9 +10,9 @@
 
 # Daily Progress 
 
-| Goal| Date| Status |
-| --- | --- | --- | --- |
-| AWS Certified Cloud Practitioner | 18 March  |  | 
+| Date| Goal| Status |
+| --- | --- | --- |
+| 18 March | AWS Certified Cloud Practitioner |  | 
 
 
 
