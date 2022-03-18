@@ -1,8 +1,8 @@
-# Languages
+### Languages
 - [ ] Java
 - [ ] Python
 
-# Architecture
+### Architecture
 - [ ] Microservices
 - [ ] Design Patterns
 - [ ] CQRS
@@ -11,41 +11,41 @@
 - [ ] REST API
 - [ ] OIDC
 
-# Cloud
+### Cloud
 - [ ] Kubernetes
 - [ ] CI/CD
 - [ ] AWS
 - [ ] Docker
 
-# Web Framework
+### Web Framework
 - [ ] SpringBoot
 - [ ] Flask
 
-# Database
+### Database
 - [ ] SQL/NoSQL
 - [ ] JPA
 - [ ] SQL Alchemy
 - [ ] Hibernate
 - [ ] Redis
 
-# Identity
+### Identity
 - [ ] OKTA
 - [ ] Keycloak
 
-# Microservice Communication
+### Microservice Communication
 - [ ] Kafka
 - [ ] RabbitMQ
 - [ ] Grpc
 
-# Tools
+### Tools
 - [ ] EKS
 - [ ] Grafana
 - [ ] Jaeger
 - [ ] Actuator
 
-# Testing
+### Testing
 - [ ] Junit
 - [ ] Mockito
 
-# IDE
+### IDE
 - [ ] IntelliJ
