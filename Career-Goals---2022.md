@@ -1,6 +1,6 @@
 | Goal| Description | Status | Daily Goal |
 | --- | --- | --- | --- |
-| AWS Certified Cloud Practitioner | Fundamental | In-Progress  |  1 hr | 
+| AWS Certified Cloud Practitioner | [Fundamentals](https://explore.skillbuilder.aws/learn/course/134/aws-cloud-practitioner-essentials)| In-Progress  |  1 hr | 
 | AWS Solution Architect  | Associate|  YTS| - |
 | AWS Solution Architect | Professional | YTS | - |
 | CKA| Kubernetes Certification| In-Progress  |  1 hr |
