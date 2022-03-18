@@ -1,14 +1,12 @@
 # Certification
 
-## AWS
 
-1. AWS Certified Cloud Practitioner - In Progress
-2. AWS Solution Architect - Associate  - YTS
-3. AWS Solution Architect - Professional - YTS
-
-
-## CKA
-YTS
+| Certification| Description | Status | Daily Goal |
+| --- | --- | --- | --- |
+| AWS Certified Cloud Practitioner | Fundamental | In-Progress  |  1 hr | 
+| AWS Solution Architect  | Associate|  YTS| - |
+| AWS Solution Architect | Professional | YTS | - |
+| CKA| Kubernetes Certification| In-Progress  |  1 hr | 
 
 # Job Change
 
