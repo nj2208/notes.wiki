@@ -15,7 +15,7 @@
 | Date| Goal| Status |
 | --- | --- | --- |
 | 18 March | AWS Certified Cloud Practitioner | 1/11 Completed |
-| 19 March | AWS Cloud Technical Essentials Course |  | 
+| 19 March | AWS Cloud Technical Essentials| Target to complete | 
 
 
 
