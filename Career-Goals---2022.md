@@ -6,7 +6,7 @@
 | CKA| Kubernetes Certification| YTS  |  - |
 | Job Change  | Switch to decent paying job in 2022|  YTS| - |
 | Learning |[Skills](https://github.com/nj2208/notes/wiki/Key-skills) to refresh | In-Progress | 2 hr |
-| AWS Coursera Specialization  |[AWS Fundamentals](https://www.coursera.org/programs/capgemini-learning-program-71mtd?authProvider=capgemini&currentTab=MY_COURSES&productId=child~vur5k30JEeuJvRIq2L0SHw&productType=s12n&showMiniModal=true)| In-Progress | 2 hr |
+| AWS Coursera Specialization (4 Courses) |[AWS Fundamentals](https://www.coursera.org/programs/capgemini-learning-program-71mtd?authProvider=capgemini&currentTab=MY_COURSES&productId=child~vur5k30JEeuJvRIq2L0SHw&productType=s12n&showMiniModal=true)| In-Progress | 2 hr |
 | Spring Boot Coursera Specialization  |[Spring Framework ](https://www.coursera.org/programs/capgemini-learning-program-71mtd?authProvider=capgemini&currentTab=MY_COURSES&productId=Jhwi10pMEeuingp4CkqC6Q&productType=s12n&showMiniModal=true)| In-Progress | 1 hr |
 
 
@@ -15,7 +15,7 @@
 | Date| Goal| Status |
 | --- | --- | --- |
 | 18 March | AWS Certified Cloud Practitioner | 1/11 Completed |
-| 19 March | AWS Certified Cloud Practitioner |  | 
+| 19 March | AWS Cloud Technical Essentials Course |  | 
 
 
 
