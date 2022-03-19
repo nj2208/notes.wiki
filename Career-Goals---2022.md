@@ -14,7 +14,8 @@
 
 | Date| Goal| Status |
 | --- | --- | --- |
-| 18 March | AWS Certified Cloud Practitioner |  | 
+| 18 March | AWS Certified Cloud Practitioner | 1/11 Completed |
+| 19 March | AWS Certified Cloud Practitioner |  | 
 
 
 
