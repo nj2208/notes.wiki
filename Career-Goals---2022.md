@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | 18 March | AWS Certified Cloud Practitioner | 1/11 Completed |
 | 19 March | AWS Cloud Technical Essentials| Week 1 completed | 
+| 20 March | AWS Cloud Technical Essentials| Week 2 started | 
 
 
 
