@@ -14,3 +14,6 @@ Types of Database Systems
     - Stores information in the form, of  key value pair like in Redis  or json as in MongoDB or graph format as in neoj
     - No standard language like SQL for relational DB
 
+3. Primary Key uniquely identifies the row in a table.
+
+
