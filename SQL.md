@@ -16,6 +16,8 @@ Types of Database Systems
 
 3. Primary Key uniquely identifies the row in a table.
 
+
+
 4. Surrogate PK does not have validity in real world and applicable only w.r.t table like auto generated id 
 
 5. Real PK has validity in real world like email id or ssn number 
@@ -23,6 +25,12 @@ Types of Database Systems
 6. foreign KEY FK identifies the PK of another table in a database and establish the relation ship between tables 
 
 7. Composite PK consists of two or more columns uniquely represent PK
+
+8. SQL is a hybrid language to interact with the database and consists of below
+     1.  Data Definition Language - for defining data base schemas 
+     2.  Data Query Language - for querying the information already stored in the database
+     3.  Data Control Language - To control access to the data in the database ( user and permissions management) 
+     4. Data Manipulation Language - to insert  , delete or update the data in a database
 
 
 
