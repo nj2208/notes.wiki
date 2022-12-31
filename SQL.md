@@ -18,6 +18,8 @@ Types of Database Systems
 
 
 
+
+
 4. Surrogate PK does not have validity in real world and applicable only w.r.t table like auto generated id 
 
 5. Real PK has validity in real world like email id or ssn number 
@@ -31,6 +33,12 @@ Types of Database Systems
      2.  Data Query Language - for querying the information already stored in the database
      3.  Data Control Language - To control access to the data in the database ( user and permissions management) 
      4. Data Manipulation Language - to insert  , delete or update the data in a database
+
+9. User details 
+
+    master - root
+    postgres - root
+
 
 
 
