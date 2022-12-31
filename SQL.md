@@ -6,8 +6,8 @@ A software program that helps to create , read , update and delete information i
 Types of Database Systems 
 
 1.  Relational DB ( SQL) - example mariaDB , Oracle , MySQL , postgres
-   - Stores information in tables in forms of rows and columns
-   - Use Structured Query Language for interaction with Database
+     - Stores information in tables in forms of rows and columns
+     - Use Structured Query Language for interaction with Database
 
 2.  Non Relational DB ( noSQL ) - Redis , MongoDB , Document DB
 
