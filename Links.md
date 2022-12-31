@@ -1,1 +1,1 @@
-#TBD
+ [Personal Blog](https://nitinj.substack.com/)
