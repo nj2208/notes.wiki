@@ -16,4 +16,15 @@ Types of Database Systems
 
 3. Primary Key uniquely identifies the row in a table.
 
+4. Surrogate PK does not have validity in real world and applicable only w.r.t table like auto generated id 
+
+5. Real PK has validity in real world like email id or ssn number 
+
+6. foreign KEY FK identifies the PK of another table in a database and establish the relation ship between tables 
+
+7. Composite PK consists of two or more columns uniquely represent PK
+
+
+
+
 
